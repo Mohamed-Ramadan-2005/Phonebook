@@ -1,7 +1,11 @@
+package ui;
+
+import command.Command;
+
 import java.util.HashMap;
 
 public class MenuHandler {
-    private HashMap<Character,Command> commandMap;
+    private HashMap<Character, Command> commandMap;
     public MenuHandler(){
         this.commandMap = new HashMap<>();
     }

@@ -1,10 +1,16 @@
+package command;
+
+import entity.Entry;
+import input.InputProvider;
+import service.PhoneServiceImpl;
+
 import java.io.IOException;
 
 public class SearchCommand implements Command {
-    private PhoneService phoneService;
+    private PhoneServiceImpl phoneService;
     private InputProvider input;
 
-    public SearchCommand(InputProvider input, PhoneService phoneService) {
+    public SearchCommand(InputProvider input, PhoneServiceImpl phoneService) {
         this.input = input;
         this.phoneService = phoneService;
     }

@@ -1,9 +1,15 @@
+package command;
+
+import entity.Entry;
+import input.InputProvider;
+import service.PhoneServiceImpl;
+
 import java.io.IOException;
 
-public class DeleteCommand implements Command{
-    private PhoneService phoneService;
+public class DeleteCommand implements Command {
+    private PhoneServiceImpl phoneService;
     private InputProvider input;
-    public DeleteCommand(InputProvider input, PhoneService phoneService) {
+    public DeleteCommand(InputProvider input, PhoneServiceImpl phoneService) {
         this.input = input;
         this.phoneService = phoneService;
     }
@@ -15,7 +21,6 @@ public class DeleteCommand implements Command{
             Entry result = phoneService.get(phoneNumber);
             if (result != null) {
                 phoneService.deleteEntry(phoneNumber);
-                System.out.println("Deleted successfully.");
             } else {
                 System.out.println("Entry does not exist.");
             }

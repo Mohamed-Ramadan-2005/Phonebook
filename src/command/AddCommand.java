@@ -1,10 +1,16 @@
+package command;
+
+import entity.Entry;
+import input.InputProvider;
+import service.PhoneServiceImpl;
+
 import java.io.IOException;
 
 public class AddCommand implements Command {
-    private PhoneService phoneService;
+    private PhoneServiceImpl phoneService;
     private InputProvider input;
 
-    public AddCommand(InputProvider input, PhoneService phoneService) {
+    public AddCommand(InputProvider input, PhoneServiceImpl phoneService) {
         this.input = input;
         this.phoneService = phoneService;
     }
@@ -17,7 +23,6 @@ public class AddCommand implements Command {
             String[] data = line.split(";");
             if (data.length == 3) {
                 phoneService.addEntry(new Entry(data[0], data[1], data[2]));
-                System.out.println("Saved successfully!");
             } else {
                 System.out.println("Invalid format.");
             }
