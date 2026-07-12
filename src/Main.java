@@ -1,4 +1,4 @@
-import DB.DatabaseConnection;
+import db.DatabaseConnection;
 import command.AddCommand;
 import command.DeleteCommand;
 import command.ListCommand;
