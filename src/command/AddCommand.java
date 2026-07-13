@@ -2,15 +2,15 @@ package command;
 
 import entity.Entry;
 import input.InputProvider;
-import service.PhoneServiceImpl;
+import service.PhoneService;
 
 import java.io.IOException;
 
 public class AddCommand implements Command {
-    private PhoneServiceImpl phoneService;
+    private PhoneService phoneService;
     private InputProvider input;
 
-    public AddCommand(InputProvider input, PhoneServiceImpl phoneService) {
+    public AddCommand(InputProvider input, PhoneService phoneService) {
         this.input = input;
         this.phoneService = phoneService;
     }

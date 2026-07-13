@@ -1,11 +1,11 @@
 package command;
 
 import entity.Entry;
-import service.PhoneServiceImpl;
+import service.PhoneService;
 
 public class ListCommand implements Command {
-    private PhoneServiceImpl phoneService;
-    public ListCommand(PhoneServiceImpl phoneService) {
+    private PhoneService phoneService;
+    public ListCommand(PhoneService phoneService) {
         this.phoneService = phoneService;
     }
     @Override
